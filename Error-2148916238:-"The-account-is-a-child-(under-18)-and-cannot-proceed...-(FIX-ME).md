@@ -6,3 +6,4 @@ Under home>{your azure app name here} click the button that says "Manifest" and 
 
 Please check out <a href="https://docs.microsoft.com/en-us/graph/api/resources/parentalcontrolsettings?view=graph-rest-1.0"> this link </a> for more information on this field and <a href="https://docs.microsoft.com/en-us/azure/active-directory/develop/reference-app-manifest#parentalcontrolsettings-attribute"> this link </a> for more overall information.
 
+If you keep experiencing this error. It is highly recommended to rather use the fast launch methods.  
